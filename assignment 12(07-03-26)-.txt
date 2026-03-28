@@ -1,0 +1,25 @@
+assignment 12(07-03-26):-
+
+Explain Netflix-like recommendations using KNN and create a small similarity example:-
+
+program:-
+
+from sklearn.neighbors import NearestNeighbors
+import numpy as np
+
+# User-Movie matrix
+data = np.array([
+    [5, 3, 0],  # U1
+    [4, 2, 0],  # U2
+    [0, 5, 4]   # U3
+])
+
+# KNN model
+model = NearestNeighbors(metric='euclidean', n_neighbors=2)
+model.fit(data)
+
+# Find neighbors for U1
+distances, indices = model.kneighbors([data[0]])
+
+print("Nearest Neighbors of U1:", indices)
+print("Distances:", distances)

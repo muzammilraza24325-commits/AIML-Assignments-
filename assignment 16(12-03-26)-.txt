@@ -1,0 +1,40 @@
+assignment 16(12-03-26):-
+
+Draw a decision tree predicting whether you should play outside:-
+
+import pandas as pd
+from sklearn.tree import DecisionTreeClassifier
+from sklearn import tree
+import matplotlib.pyplot as plt
+
+# Create dataset
+data = {
+    'Outlook': [0, 0, 1, 2, 2, 2, 1, 0],
+    'Humidity': [0, 0, 0, 0, 1, 1, 1, 1],
+    'Wind': [0, 1, 0, 0, 0, 1, 1, 0],
+    'Play': [0, 0, 1, 1, 1, 0, 1, 1]
+}
+
+df = pd.DataFrame(data)
+
+# Features and Labels
+X = df[['Outlook', 'Humidity', 'Wind']]
+y = df['Play']
+
+# Train model
+model = DecisionTreeClassifier()
+model.fit(X, y)
+
+# Predict for new input
+# Example: Sunny (0), Normal Humidity (1), Weak Wind (0)
+prediction = model.predict([[0, 1, 0]])
+
+print("Prediction (1=Play, 0=No Play):", prediction[0])
+
+# Visualize tree
+plt.figure()
+tree.plot_tree(model,
+               feature_names=['Outlook', 'Humidity', 'Wind'],
+               class_names=['No', 'Yes'],
+               filled=True)
+plt.show()

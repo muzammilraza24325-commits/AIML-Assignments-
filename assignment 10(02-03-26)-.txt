@@ -1,0 +1,51 @@
+assignment 10(02-03-26):-
+
+Suggest ML problems in college, healthcare, shopping and describe input → output:-
+
+A. College Domain
+
+Problem: Student Performance Prediction
+
+Input → Output:
+Study hours, attendance, assignment scores → Final exam marks/grade
+Description:
+Predicts student performance to identify at-risk students early.
+
+Problem: Attendance Prediction System
+
+Input → Output:
+Past attendance, timetable, holidays → Future attendance probability
+Description:
+Helps teachers track and improve attendance patterns.
+
+B. Healthcare Domain
+
+Problem: Disease Prediction System
+
+Input → Output:
+Symptoms, age, medical history → Disease type
+Description:
+Assists doctors in early diagnosis.
+
+Problem: Patient Readmission Prediction
+
+Input → Output:
+Previous visits, treatment history → Readmission risk (Yes/No)
+Description:
+Helps hospitals reduce readmission rates.
+
+C. Shopping / E-Commerce Domain
+
+Problem: Product Recommendation System
+
+Input → Output:
+User browsing history, purchases → Recommended products
+Description:
+Improves customer experience and sales.
+
+Problem: Price Prediction Model
+
+Input → Output:
+Product features, demand, season → Predicted price
+Description:
+Helps sellers optimize pricing strategies.

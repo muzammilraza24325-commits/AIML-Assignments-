@@ -1,0 +1,26 @@
+assignment 8(26-02-26):-
+
+Clean a dataset by handling missing values, removing duplicates, standardizing text, and explain why cleaning matters:-
+
+program:-
+
+import pandas as pd
+
+df = pd.read_csv("data.csv")
+
+print("\n--- Original Data ---")
+print(df.head())
+
+df.fillna({
+    'Name': 'Unknown',
+    'Marks': df['Marks'].mean(),
+    'City': 'Not Specified'
+}, inplace=True)
+
+df.drop_duplicates(inplace=True)
+
+df['Name'] = df['Name'].str.lower().str.strip()
+df['City'] = df['City'].str.lower().str.strip()
+
+print("\n--- Cleaned Data ---")
+print(df.head())

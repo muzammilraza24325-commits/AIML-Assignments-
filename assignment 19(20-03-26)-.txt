@@ -1,0 +1,99 @@
+assignment 19(20-03-26):-
+
+Collect 20 messy sentences and identify slang, emojis, typos; explain preprocessing needed:-
+
+1. Messy Sentences Dataset
+“Heyyyy!!! how r uuu?? 😜”
+“I cant beleive this happened lol!!!”
+“Win $$$ now!!! click here 👉 www.fake.com”
+“Gud mrng brooo 😊 hv a gr8 day”
+“This is sooo coool 🔥🔥🔥”
+“Plz send me d notes asap!!!”
+“OMG!!! that was amaaazing 😍😍”
+“Meet me @ 5pm?? dont b late!!”
+“I luv this movieeee sooo much!!! ❤️”
+“You’ve won a free gift card!!! 🎉🎉”
+“hahaha that was funnyyyy 😂😂”
+“Wat r u doing rn?? 🤔”
+“Thnx for ur help!!! 😊”
+“Sry I’ll call u l8r”
+“This product is awsm!!! must buy 👍”
+“Goood nighttt sweet dreamzzz 😴”
+“Cant waittt for the partyyy!!! 🥳”
+“Yessss finally doneeee!!! 😎”
+“Why u do dis??? 😡”
+“Okiee see u soonnn!!! 👋”
+
+2. Identified Issues
+
+A. Slang / Short Forms
+r → are
+u → you
+hv → have
+gr8 → great
+asap → as soon as possible
+rn → right now
+thnx → thanks
+sry → sorry
+l8r → later
+awsm → awesome
+
+B. Emojis
+😜 😂 😍 🎉 ❤️ 😎 😡 😴 🥳 👍 👋
+Represent emotions but not directly usable in ML models
+
+C. Typos / Elongations
+heyyyy, uuu, sooo, coool, funnyyyy
+beleive → believe
+gud → good
+amaaazing → amazing
+
+D. Special Characters / Noise
+!!!, $$$, @, 👉, URLs
+Repeated punctuation
+
+3. Required Preprocessing Steps
+
+1. Lowercasing
+Convert all text to lowercase
+“Heyyyy” → “heyyyy”
+
+2. Remove Noise
+Remove:
+URLs
+Special symbols ($, @, 👉)
+Clean text for analysis
+
+3. Handle Emojis
+Option 1: Remove emojis
+Option 2: Convert to text
+😊 → “happy”
+😡 → “angry”
+
+4. Normalize Slang
+Convert slang to full form
+“u” → “you”, “gr8” → “great”
+
+5. Correct Typos
+Spell correction
+“beleive” → “believe”
+
+6. Reduce Elongations
+“soooo” → “so”
+“goood” → “good”
+
+7. Tokenization
+Split sentence into words
+“i love this movie” → [i, love, this, movie]
+
+8. Stopword Removal (Optional)
+Remove common words (is, the, and)
+
+4. Example Transformation
+
+Original:
+“Heyyyy!!! how r uuu?? 😜”
+
+Processed:
+“hey how are you”
+

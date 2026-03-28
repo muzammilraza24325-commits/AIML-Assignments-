@@ -1,0 +1,51 @@
+assignment 15(11-03-26):-
+
+Perform K-Means clustering on a mall dataset and describe customer groups:-
+
+program:-
+
+import pandas as pd
+import matplotlib.pyplot as plt
+from sklearn.cluster import KMeans
+
+# Load dataset (Mall Customers CSV)
+df = pd.read_csv("Mall_Customers.csv")
+
+# Select features
+X = df[['Annual Income (k$)', 'Spending Score (1-100)']]
+
+# Apply K-Means
+kmeans = KMeans(n_clusters=5, random_state=0)
+df['Cluster'] = kmeans.fit_predict(X)
+
+# Plot clusters
+plt.figure()
+plt.scatter(X.iloc[:, 0], X.iloc[:, 1], c=df['Cluster'])
+plt.xlabel("Annual Income")
+plt.ylabel("Spending Score")
+plt.title("Customer Segments")
+plt.show()
+
+Customer Groups (Interpretation)
+
+After clustering (typically K=5), we get:
+
+ 1. High Income – High Spending
+Premium customers
+Target with luxury products
+
+ 2. High Income – Low Spending
+Rich but conservative
+Need marketing strategies to increase spending
+
+ 3. Low Income – High Spending
+Impulsive buyers
+Offer discounts carefully
+
+ 4. Low Income – Low Spending
+Budget customers
+Focus on basic, affordable products
+
+ 5. Medium Income – Medium Spending
+Average customers
+Stable segment

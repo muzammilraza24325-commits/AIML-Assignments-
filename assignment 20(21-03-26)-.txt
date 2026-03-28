@@ -1,0 +1,37 @@
+assignment 20(21-03-26):-
+
+Write code to remove punctuation, lowercase text, remove stopwords and test it:-
+
+import string
+from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS
+
+# Preprocessing function
+def preprocess_text(text):
+    # 1. Lowercase
+    text = text.lower()
+    
+    # 2. Remove punctuation
+    text = text.translate(str.maketrans('', '', string.punctuation))
+    
+    # 3. Tokenization
+    words = text.split()
+    
+    # 4. Remove stopwords
+    filtered_words = [word for word in words if word not in ENGLISH_STOP_WORDS]
+    
+    # Join back to sentence
+    return " ".join(filtered_words)
+
+# Test sentences
+sentences = [
+    "Hey!!! How are you doing today?",
+    "This is a simple, test sentence.",
+    "Machine learning is amazing and powerful!"
+]
+
+# Apply preprocessing
+print("--- Processed Output ---")
+for s in sentences:
+    print("Original :", s)
+    print("Processed:", preprocess_text(s))
+    print()

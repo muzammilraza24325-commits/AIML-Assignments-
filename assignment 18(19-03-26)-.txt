@@ -1,0 +1,40 @@
+assignment 18(19-03-26):-
+
+ Submit a 1-page proposal with problem, dataset, algorithm, expected output:-
+
+1. Problem Statement
+
+In retail businesses, understanding customer behavior is essential for targeted marketing and improving sales. However, customers have diverse purchasing patterns, making it difficult to categorize them manually.
+This project aims to segment customers into meaningful groups based on their income and spending behavior using Machine Learning.
+
+2. Dataset
+Name: Mall Customer Dataset
+Features Used:
+Annual Income (k$)
+Spending Score (1–100)
+Source: Public datasets (e.g., Kaggle)
+Description:
+The dataset contains customer demographic and spending information, which helps identify purchasing patterns.
+3. Algorithm
+Technique: K-Means Clustering
+Type: Unsupervised Learning
+
+Steps:
+
+Load and pre-process dataset
+Select relevant features (Income, Spending Score)
+Apply K-Means algorithm
+Group customers into clusters (K ≈ 5)
+Visualize clusters using scatter plots
+4. Expected Output
+Customers divided into distinct groups, such as:
+High Income – High Spending
+High Income – Low Spending
+Low Income – High Spending
+Low Income – Low Spending
+Medium Income – Medium Spending
+Visual representation of clusters
+Insights for targeted marketing strategies
+5. Conclusion
+
+This project will help businesses understand customer segments and improve decision-making using data-driven techniques. It demonstrates the practical application of K-Means clustering in real-world scenarios.
